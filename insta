@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Twój link NFC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
+  <h1>Kliknij poniżej, aby otworzyć link:</h1>
+  <a id="link" href="https://bit.ly/https://www.instagram.com/cblaszczyk1403/" target="_blank" style="font-size:20px;color:blue;text-decoration:underline;">Otwórz</a>
+</body>
+</html>
